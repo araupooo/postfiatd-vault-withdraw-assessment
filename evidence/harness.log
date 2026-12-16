@@ -1,0 +1,26 @@
+case=zero-vault-id result=temMALFORMED expected=temMALFORMED status=PASS
+case=amount-zero result=temBAD_AMOUNT expected=temBAD_AMOUNT status=PASS
+case=dst-zero result=temMALFORMED expected=temMALFORMED status=PASS
+case=preflight-ok result=tesSUCCESS expected=tesSUCCESS status=PASS
+case=vault-missing result=tecNO_ENTRY expected=tecNO_ENTRY status=PASS
+case=wrong-asset result=tecWRONG_ASSET expected=tecWRONG_ASSET status=PASS
+case=by-asset-ok result=tesSUCCESS expected=tesSUCCESS status=PASS
+case=by-share-ok result=tesSUCCESS expected=tesSUCCESS status=PASS
+case=non-transferable result=tecNO_PERMISSION expected=tecNO_PERMISSION status=PASS
+case=bad-policy result=tefINTERNAL expected=tefINTERNAL status=PASS
+case=frozen-destination result=tecFROZEN expected=tecFROZEN status=PASS
+case=frozen-shares result=tecFROZEN expected=tecFROZEN status=PASS
+case=account-deletion-vault-gone result=tecNO_ENTRY expected=tecNO_ENTRY status=PASS
+case=redeem-pro-rata result=500 expected=500 status=PASS
+case=redeem-precision-loss result=0 expected=0 status=PASS
+case=insufficient-shares result=tecINSUFFICIENT_FUNDS expected=tecINSUFFICIENT_FUNDS status=PASS
+case=vault-illiquid result=tecINSUFFICIENT_FUNDS expected=tecINSUFFICIENT_FUNDS status=PASS
+case=withdraw-ok result=tesSUCCESS expected=tesSUCCESS status=PASS
+case=resource-exhaustion-1000-withdraws result=1000 expected=1000 status=PASS
+case=resource-exhaustion-fee-bound result=50 expected=50 status=PASS
+case=manifest-report.md result=6b1b853e8a5f8278d85a529bb1857717a693bba59ee958265753486c9eeeed73 expected=6b1b853e8a5f8278d85a529bb1857717a693bba59ee958265753486c9eeeed73 status=PASS
+case=manifest-README.md result=fe43f395e2e23129bc9e9d2cdbedd32bb98d8d6f0da7d30fda53ae3677786a37 expected=fe43f395e2e23129bc9e9d2cdbedd32bb98d8d6f0da7d30fda53ae3677786a37 status=PASS
+case=manifest-tamper-detected result=True expected=True status=PASS
+manifest-tamper recorded=6b1b853e8a5f8278d85a529bb1857717a693bba59ee958265753486c9eeeed73 actual=40fe9a94325bc39ba77fd71d29c7ac3f53937c8f57722f62d4ee3a7807e5b98f
+cases=23 passed=23
+harness=PASS
